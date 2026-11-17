@@ -77,13 +77,12 @@
 
 | Project | Description | Tech Stack |
 |:---|:---|:---|
-| 🩺 [**Doctor Diagnosis Assistant**](https://github.com/mratulsingh09/Doctor-Diagnosis-Assistant) | Clinical decision support platform with structured patient intake, ML-driven disease predictions, and LLM differential reasoning with multi-provider fallback. | `FastAPI` `React 19` `Vite` `PostgreSQL` `Scikit-learn` `Groq/OpenRouter` |
-| 📸 [**ModiCam**](https://github.com/mratulsingh09/ModiCam) | Real-time AI face-swapping virtual camera application with adaptive hardware acceleration and direct OBS Virtual Camera streaming. | `Python` `OpenCV` `InsightFace` `ONNX Runtime` `PyVirtualCam` |
-| 🩸 [**Blood Camp Finder**](https://github.com/mratulsingh09/Blood-Camp-Finder-V3.1) | Cross-platform mobile application and admin portal for discovering live donation drives, blood bank inventories, and emergency donors. | `Flutter` `Dart` `Firebase` `OpenStreetMap` `FL Chart` |
-| 🖥️ [**PC Build Advisor**](https://github.com/mratulsingh09/PCBuildAdvisor) | Intelligent PC builder offering budget-weighted component recommendations and sequential hardware compatibility validation. | `C#` `ASP.NET Web Forms` `SQL Server` `ADO.NET` |
-| 💬 [**Web Chat App**](https://github.com/mratulsingh09/Web_Chat_App) | Modern real-time messaging application supporting 1-on-1 chats, group messaging, and instant notification updates. | `React 18` `Vite` `Firebase RTDB` `Tailwind CSS` `Framer Motion` |
-| 🧩 [**KL Subject Code Replacer**](https://github.com/mratulsingh09/KL-Subject-Code-Replacer) | Chrome extension (Manifest V3) that dynamically converts cryptic subject codes into readable names on ERP timetables. | `JavaScript` `Chrome Extensions V3` `MutationObserver` |
-| 🕹️ [**Nested Tic-Tac-Toe**](https://github.com/mratulsingh09/Nested_Tic_Tac_Toe) | Strategic Ultimate Tic-Tac-Toe multiplayer game with real-time room matchmaking via WebSockets. | `Node.js` `Express` `Socket.IO` `HTML5/CSS3` |
+| 😊 [**Face Reaction**](https://github.com/mratulsingh09/face-reaction) | Real-time face emotion detection using ONNX models (YuNet face detection + FERPlus + ViT). | `Python` `ONNX Runtime` `YuNet` `FERPlus` `ViT` |
+| 🎓 [**KLU Academic Timetable**](https://github.com/mratulsingh09/Klu-Academic-time-table) | Student-friendly tool that lets everyone see their timetable, attendance percentage, and academic data in one place. | `JavaScript` |
+| 🤖 [**ProcPulse AI**](https://github.com/mratulsingh09/procpulse-ai) | Python-based AI project. | `Python` |
+| 📧 [**Pro Mailer**](https://github.com/mratulsingh09/Pro-mailer) | Send many emails at once with a single message using Pro Mailer. | `HTML` |
+| 🗄️ [**DataForge**](https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future) | Fun demo website for storing your data for the future. | `HTML` |
+| ✈️ **Travel Project** *(private)* | Travel project built with Django. | `Django` `Jupyter Notebook` |
 
 ---
 
@@ -94,7 +93,7 @@
 <br/>
 <div align="center">
   <img src="https://img.shields.io/badge/Total%20Contributions-170+-38BDF8?style=for-the-badge&logo=github&logoColor=white" alt="Contributions" />
-  <img src="https://img.shields.io/badge/Public%20Repositories-11-818CF8?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
+  <img src="https://img.shields.io/badge/Public%20Repositories-6-818CF8?style=for-the-badge&logo=git&logoColor=white" alt="Repositories" />
   <img src="https://img.shields.io/badge/Developer%20Status-Active%20Builder-34D399?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="Status" />
 </div>
 
