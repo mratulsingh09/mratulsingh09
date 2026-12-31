@@ -1,10 +1,12 @@
-"""Generate dark & light SVG assets and README.md for mratulsingh09 from real GitHub data."""
+"""Generate dark & light SVG assets for mratulsingh09 from scripts/data.json."""
 from pathlib import Path
 import html
+import json
 
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 ASSETS.mkdir(parents=True, exist_ok=True)
+DATA = json.loads((ROOT / "scripts" / "data.json").read_text(encoding="utf-8"))
 
 THEMES = {
     "light": {
@@ -15,6 +17,7 @@ THEMES = {
         "muted": "#57606a",
         "accent": "#0969da",
         "accent2": "#1a7f37",
+        "accent3": "#8250df",
         "chip_bg": "#eaeef2",
         "grid": "#e5e9ee",
         "bar_bg": "#eaeef2",
@@ -28,6 +31,7 @@ THEMES = {
         "muted": "#8b949e",
         "accent": "#58a6ff",
         "accent2": "#3fb950",
+        "accent3": "#bc8cff",
         "chip_bg": "#21262d",
         "grid": "#21262d",
         "bar_bg": "#21262d",
@@ -38,16 +42,7 @@ THEMES = {
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
 
-MERGED_PRS = [
-    ("youtube-automation-agent", 19),
-    ("open-source-discovery-platform", 2),
-    ("Musical-Match-Saga", 2),
-    ("signet", 1),
-    ("Halonyx", 1),
-    ("HatchAI", 1),
-    ("agent-skills", 1),
-    ("raspberry-pi-chromium-kiosk", 1),
-]
+MERGED_PRS = [(x["repo"], x["count"]) for x in DATA["merged_prs"]]
 TOTAL_PRS = sum(c for _, c in MERGED_PRS)
 
 
@@ -56,35 +51,37 @@ def write_svg(name: str, body: str):
 
 
 def make_banner(mode: str, t: dict) -> str:
-    # Subtle animated tracking dots constellation on the right (homage to 1-tracker)
     pts = [
-        (690, 52), (735, 36), (782, 58), (812, 102),
-        (775, 140), (722, 148), (682, 114), (738, 92),
+        (680, 48), (728, 30), (776, 52), (812, 98),
+        (778, 146), (724, 154), (674, 120), (734, 92),
     ]
     edges = [
         (0, 1), (1, 2), (2, 3), (3, 4), (4, 5), (5, 6), (6, 0),
         (0, 7), (1, 7), (2, 7), (4, 7), (5, 7), (6, 7),
     ]
     lines = "\n".join(
-        f'  <line x1="{pts[a][0]}" y1="{pts[a][1]}" x2="{pts[b][0]}" y2="{pts[b][1]}" stroke="{t["accent"]}" stroke-opacity="0.28" stroke-width="1.2"/>'
+        f'  <line x1="{pts[a][0]}" y1="{pts[a][1]}" x2="{pts[b][0]}" y2="{pts[b][1]}" stroke="{t["accent"]}" stroke-opacity="0.30" stroke-width="1.2"/>'
         for a, b in edges
     )
     dots = "\n".join(
-        f'  <circle cx="{x}" cy="{y}" r="{3.2 if i != 7 else 4.5}" fill="{t["accent"] if i % 2 == 0 else t["accent2"]}">'
-        f'<animate attributeName="opacity" values="0.45;1;0.45" dur="{2.6 + (i % 4) * 0.6:.1f}s" repeatCount="indefinite"/></circle>'
+        f'  <circle cx="{x}" cy="{y}" r="{3.2 if i != 7 else 5.0}" fill="{[t["accent"], t["accent2"], t["accent3"]][i % 3]}">'
+        f'<animate attributeName="opacity" values="0.4;1;0.4" dur="{2.4 + (i % 4) * 0.6:.1f}s" repeatCount="indefinite"/></circle>'
         for i, (x, y) in enumerate(pts)
     )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 185" width="860" height="185">
-  <rect width="860" height="185" rx="14" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.2"/>
-  <g opacity="0.5">
-    <path d="M0 46 H860 M0 92 H860 M0 138 H860" stroke="{t["grid"]}" stroke-width="1"/>
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 192" width="860" height="192">
+  <rect width="860" height="192" rx="14" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.2"/>
+  <g opacity="0.55">
+    <path d="M0 48 H860 M0 96 H860 M0 144 H860" stroke="{t["grid"]}" stroke-width="1"/>
   </g>
 {lines}
 {dots}
-  <text x="40" y="54" font-family="{MONO}" font-size="12" fill="{t["accent"]}" letter-spacing="1.2">VIJAYAWADA, INDIA  ·  B.TECH CSE</text>
-  <text x="40" y="102" font-family="{FONT}" font-size="40" font-weight="700" fill="{t["text"]}" letter-spacing="-0.8">Atul Raj Singh</text>
-  <text x="40" y="136" font-family="{FONT}" font-size="16" fill="{t["muted"]}">I build real-time AI, RAG tools, and the full-stack apps students actually use.</text>
-  <text x="40" y="160" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">@mratulsingh09  ·  {TOTAL_PRS} merged PRs  ·  15 original repos  ·  63 public repos</text>
+  <rect x="40" y="34" width="10" height="10" rx="5" fill="{t["accent2"]}">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/>
+  </rect>
+  <text x="58" y="43" font-family="{MONO}" font-size="11.5" fill="{t["accent"]}" letter-spacing="1.2">{html.escape(DATA["location"].upper())}  ·  {html.escape(DATA["role"].upper())}</text>
+  <text x="40" y="96" font-family="{FONT}" font-size="42" font-weight="700" fill="{t["text"]}" letter-spacing="-0.8">{html.escape(DATA["name"])}</text>
+  <text x="40" y="130" font-family="{FONT}" font-size="16" fill="{t["muted"]}">{html.escape(DATA["tagline"])}</text>
+  <text x="40" y="160" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">@{DATA["handle"]}  ·  {TOTAL_PRS} merged PRs  ·  {DATA["original_repos"]} original repos  ·  {DATA["public_repos"]} public repos</text>
 </svg>'''
 
 
@@ -96,7 +93,6 @@ def make_pill(label: str, mode: str, t: dict, width: int = 112) -> str:
 
 
 def make_tally(mode: str, t: dict) -> str:
-    # Horizontal stacked bar + legend
     bar_x, bar_y, bar_w, bar_h = 32, 68, 796, 22
     segments = []
     cur = bar_x
@@ -123,10 +119,40 @@ def make_tally(mode: str, t: dict) -> str:
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="860" height="170">
   <rect width="860" height="170" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.2"/>
   <text x="32" y="36" font-family="{FONT}" font-size="18" font-weight="700" fill="{t["text"]}">{TOTAL_PRS} pull requests merged into {len(MERGED_PRS)} projects</text>
-  <text x="32" y="54" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Live breakdown via GitHub API · sorted by merged count</text>
+  <text x="32" y="54" font-family="{MONO}" font-size="11.5" fill="{t["muted"]}">Auto-updated weekly via GitHub Actions · sorted by merged count</text>
   <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="4" fill="{t["bar_bg"]}"/>
 {chr(10).join(segments)}
 {chr(10).join(legend_items)}
+</svg>'''
+
+
+def make_pipeline(mode: str, t: dict) -> str:
+    steps = [
+        ("01  IDEA", "Spot a real friction", "attendance · PDFs · APIs", t["accent"]),
+        ("02  BUILD", "FastAPI / Node / React", "clean API + live UI", t["accent2"]),
+        ("03  INTELLIGENCE", "RAG · ONNX · ML", "ChromaDB · Gemini · ViT", t["accent3"]),
+        ("04  SHIP", "GitHub + Vercel", "CI actions & live demos", t["accent"]),
+    ]
+    nodes = []
+    for i, (head, line1, line2, color) in enumerate(steps):
+        x = 24 + i * 208
+        nodes.append(
+            f'  <rect x="{x}" y="46" width="184" height="80" rx="10" fill="{t["bg"]}" stroke="{t["border"]}" stroke-width="1.2"/>'
+            f'  <rect x="{x}" y="46" width="184" height="4" rx="2" fill="{color}"/>'
+            f'  <text x="{x+14}" y="72" font-family="{MONO}" font-size="10.5" font-weight="700" fill="{color}">{html.escape(head)}</text>'
+            f'  <text x="{x+14}" y="94" font-family="{FONT}" font-size="13" font-weight="600" fill="{t["text"]}">{html.escape(line1)}</text>'
+            f'  <text x="{x+14}" y="113" font-family="{MONO}" font-size="10.5" fill="{t["muted"]}">{html.escape(line2)}</text>'
+        )
+        if i < len(steps) - 1:
+            ax = x + 186
+            nodes.append(
+                f'  <path d="M{ax} 86 H{ax+18}" stroke="{t["muted"]}" stroke-width="1.5" stroke-dasharray="3,2"/>'
+                f'  <polygon points="{ax+16},82 {ax+22},86 {ax+16},90" fill="{t["muted"]}"/>'
+            )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="860" height="148">
+  <rect width="860" height="148" rx="12" fill="{t["card"]}" stroke="{t["border"]}" stroke-width="1.2"/>
+  <text x="24" y="30" font-family="{MONO}" font-size="11.5" font-weight="700" fill="{t["muted"]}" letter-spacing="0.8">HOW I BUILD  ·  FROM LAB IDEA TO LIVE APP</text>
+{chr(10).join(nodes)}
 </svg>'''
 
 
@@ -186,6 +212,22 @@ def make_info_card(title: str, rows: list[tuple[str, str]], t: dict) -> str:
 </svg>'''
 
 
+def make_strip(mode: str, t: dict) -> str:
+    bars = []
+    for i in range(43):
+        x = i * 20 + 6
+        h = 8 + ((i * 7) % 18)
+        y = (32 - h) / 2
+        c = [t["accent"], t["accent2"], t["accent3"]][i % 3]
+        bars.append(
+            f'  <rect x="{x}" y="{y:.1f}" width="6" height="{h}" rx="3" fill="{c}" opacity="0.55">'
+            f'<animate attributeName="opacity" values="0.25;0.9;0.25" dur="{2.2 + (i % 5) * 0.5:.1f}s" repeatCount="indefinite"/></rect>'
+        )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 32" width="860" height="32">
+{chr(10).join(bars)}
+</svg>'''
+
+
 for mode, t in THEMES.items():
     write_svg(f"banner-{mode}.svg", make_banner(mode, t))
     write_svg(f"link-linkedin-{mode}.svg", make_pill("LinkedIn", mode, t, 108))
@@ -193,6 +235,7 @@ for mode, t in THEMES.items():
     write_svg(f"link-oss-{mode}.svg", make_pill("Merged PRs", mode, t, 118))
     write_svg(f"link-portfolio-{mode}.svg", make_pill("Portfolio", mode, t, 106))
     write_svg(f"tally-{mode}.svg", make_tally(mode, t))
+    write_svg(f"pipeline-{mode}.svg", make_pipeline(mode, t))
     write_svg(
         f"card-nyaya-{mode}.svg",
         make_hero_card(
@@ -274,5 +317,6 @@ for mode, t in THEMES.items():
             t,
         ),
     )
+    write_svg(f"strip-{mode}.svg", make_strip(mode, t))
 
 print(f"Generated {len(list(ASSETS.glob('*.svg')))} SVG assets in {ASSETS}")

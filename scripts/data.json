@@ -1,0 +1,22 @@
+{
+  "name": "Atul Raj Singh",
+  "handle": "mratulsingh09",
+  "location": "Vijayawada, India",
+  "role": "B.Tech CSE Student",
+  "tagline": "I build real-time AI, RAG tools, and the full-stack apps students actually use.",
+  "portfolio": "https://atul-raj-singh-portfolio.vercel.app",
+  "linkedin": "https://www.linkedin.com/in/atul-raj-singh/",
+  "email": "arajsingh619@gmail.com",
+  "public_repos": 63,
+  "original_repos": 15,
+  "merged_prs": [
+    { "repo": "youtube-automation-agent", "count": 19 },
+    { "repo": "open-source-discovery-platform", "count": 2 },
+    { "repo": "Musical-Match-Saga", "count": 2 },
+    { "repo": "signet", "count": 1 },
+    { "repo": "Halonyx", "count": 1 },
+    { "repo": "HatchAI", "count": 1 },
+    { "repo": "agent-skills", "count": 1 },
+    { "repo": "raspberry-pi-chromium-kiosk", "count": 1 }
+  ]
+}
