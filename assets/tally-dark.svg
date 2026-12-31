@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="860" height="170">
+  <rect width="860" height="170" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
+  <text x="32" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">28 pull requests merged into 8 projects</text>
+  <text x="32" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">Live breakdown via GitHub API · sorted by merged count</text>
+  <rect x="32" y="68" width="796" height="22" rx="4" fill="#21262d"/>
+  <rect x="32.0" y="68" width="538.6" height="22" rx="3" fill="#58a6ff"/>
+  <rect x="572.1" y="68" width="55.4" height="22" rx="3" fill="#3fb950"/>
+  <rect x="629.0" y="68" width="55.4" height="22" rx="3" fill="#bc8cff"/>
+  <rect x="685.9" y="68" width="26.9" height="22" rx="3" fill="#d29922"/>
+  <rect x="714.3" y="68" width="26.9" height="22" rx="3" fill="#ff7b72"/>
+  <rect x="742.7" y="68" width="26.9" height="22" rx="3" fill="#79c0ff"/>
+  <rect x="771.1" y="68" width="26.9" height="22" rx="3" fill="#8b949e"/>
+  <rect x="799.6" y="68" width="26.9" height="22" rx="3" fill="#56d364"/>
+  <rect x="32" y="108" width="10" height="10" rx="2" fill="#58a6ff"/><text x="48" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">youtube-automation-ag…</text><text x="216" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">19</text>
+  <rect x="234" y="108" width="10" height="10" rx="2" fill="#3fb950"/><text x="250" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">open-source-discovery…</text><text x="418" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">2</text>
+  <rect x="436" y="108" width="10" height="10" rx="2" fill="#bc8cff"/><text x="452" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">Musical-Match-Saga</text><text x="620" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">2</text>
+  <rect x="638" y="108" width="10" height="10" rx="2" fill="#d29922"/><text x="654" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">signet</text><text x="822" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+  <rect x="32" y="134" width="10" height="10" rx="2" fill="#ff7b72"/><text x="48" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">Halonyx</text><text x="216" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+  <rect x="234" y="134" width="10" height="10" rx="2" fill="#79c0ff"/><text x="250" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">HatchAI</text><text x="418" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+  <rect x="436" y="134" width="10" height="10" rx="2" fill="#8b949e"/><text x="452" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">agent-skills</text><text x="620" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+  <rect x="638" y="134" width="10" height="10" rx="2" fill="#56d364"/><text x="654" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">raspberry-pi-chromium…</text><text x="822" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+</svg>

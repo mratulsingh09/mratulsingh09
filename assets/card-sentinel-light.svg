@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 154" width="416" height="154">
+  <rect width="416" height="154" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328">SentinelAPI</text>
+  <text x="394" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1a7f37">Security · Live</text>
+  <text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Intelligent API rate-limiter, threat detector</text>
+  <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">and real-time traffic simulator dashboard.</text>
+  <rect x="22.0" y="114" width="64.3" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="54.2" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">Node.js</text>
+  <rect x="92.3" y="114" width="78.1" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="131.4" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">Socket.IO</text>
+  <rect x="176.4" y="114" width="57.4" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="205.1" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">SQLite</text>
+  <rect x="239.8" y="114" width="50.5" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="265.1" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">React</text>
+</svg>

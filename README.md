@@ -1,40 +1,41 @@
+<a href="https://github.com/mratulsingh09"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Atul Raj Singh. B.Tech CSE student in Vijayawada, India. I build real-time AI, RAG tools, and the full-stack apps students actually use. 28 merged PRs, 15 original repos, 63 public repos."></picture></a>
+
 <p align="center">
-  <img src="assets/header.svg" width="100%" alt="Atul Raj Singh. Full-stack and mobile developer, building AI and computer vision apps. A face made of tracking points changes between neutral, happiness and surprise.">
+  <a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-oss-dark.svg"><img src="assets/link-oss-light.svg" height="36" alt="Merged PRs"></picture></a>
+  <a href="https://github.com/mratulsingh09/atul-raj-singh-portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/atul-raj-singh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+  <a href="mailto:arajsingh619@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="36" alt="Email"></picture></a>
+</p>
+
+I'm a **B.Tech CSE student** from Vijayawada who likes building things that run live—whether it's a webcam emotion detector, a legal-tech RAG explorer that cites real Supreme Court cases, or a Chrome extension that saves classmates from checking attendance manually.
+
+## Open source
+
+<a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tally-dark.svg"><img src="assets/tally-light.svg" width="100%" alt="28 pull requests merged into 8 projects: youtube-automation-agent 19, open-source-discovery-platform 2, Musical-Match-Saga 2, signet 1, Halonyx 1, HatchAI 1, agent-skills 1, raspberry-pi-chromium-kiosk 1."></picture></a>
+
+**28 merged PRs across 8 repositories**, mostly automation agents, discovery platforms, and developer tooling—including `youtube-automation-agent`, `open-source-discovery-platform`, `Musical-Match-Saga`, `signet`, `Halonyx`, `HatchAI`, `agent-skills`, and `raspberry-pi-chromium-kiosk`.
+
+## Things I've built
+
+<a href="https://github.com/mratulsingh09/nyayasearch"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-nyaya-dark.svg"><img src="assets/card-nyaya-light.svg" width="100%" alt="NyayaSearch: Indian Supreme Court RAG Explorer using FastAPI, ChromaDB, Ollama, Google Gemini, React, and Supabase."></picture></a>
+
+<p align="center">
+  <a href="https://github.com/mratulsingh09/sentinelapi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-sentinel-dark.svg"><img src="assets/card-sentinel-light.svg" width="416" alt="SentinelAPI: Intelligent API Rate-Limiter, Threat Detector and Real-Time Traffic Simulator using Node.js, Socket.IO, SQLite, and React."></picture></a>&nbsp;
+  <a href="https://github.com/mratulsingh09/face-reaction"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-face-dark.svg"><img src="assets/card-face-light.svg" width="416" alt="Face Reaction: Real-time face emotion detection using ONNX models (YuNet, FERPlus, ViT)."></picture></a>
 </p>
 
 <p align="center">
-  <img src="assets/about.svg" width="100%" alt="About me. builds: Full-stack web apps, cross-platform mobile apps and real-time AI. interests: Machine learning, computer vision, WebSockets, healthcare informatics and modern UI. good at: Rapid prototypes, API design, end-to-end integration and clean docs. ask about: React, FastAPI, Python, Flutter, Node.js, C# or vision pipelines.">
+  <a href="https://github.com/mratulsingh09/procpulse-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-procpulse-dark.svg"><img src="assets/card-procpulse-light.svg" width="416" alt="ProcPulse AI: Watches a Linux system live and flags unusual processes using Python, FastAPI, and scikit-learn."></picture></a>&nbsp;
+  <a href="https://github.com/mratulsingh09/Klu-Academic-time-table"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-klu-dark.svg"><img src="assets/card-klu-light.svg" width="416" alt="KLU Timetable: Chrome extension showing subject names, live classes, and attendance percentage."></picture></a>
 </p>
 
-<p align="center">
-  <img src="assets/skills.svg" width="100%" alt="Proficiencies. Languages: Python, JavaScript, Dart, C#, C++, HTML5, CSS3, SQL. Frameworks: React 19, FastAPI, Flutter, Node.js, Express.js, ASP.NET, Tailwind CSS, Socket.IO, Vite. AI and vision: OpenCV, MediaPipe, scikit-learn, ONNX Runtime. Data and DevOps: PostgreSQL, Firebase, SQLite, Docker, Git, GitHub.">
-</p>
+Also tinkering with [Wasm-trace](https://github.com/mratulsingh09/Wasm-trace), [Hisaably](https://github.com/mratulsingh09/Hisaably), [glowblock](https://github.com/mratulsingh09/glowblock), [Pro-mailer](https://github.com/mratulsingh09/Pro-mailer), and [DataForge](https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future).
+
+## Right now
 
 <p align="center">
-  <a href="https://github.com/mratulsingh09/face-reaction"><img src="assets/project-face.svg" width="410" alt="Face Reaction: Finds faces in a live webcam feed and reads their emotion. Python, ONNX Runtime, YuNet, FERPlus, ViT."></a>
-  <a href="https://github.com/mratulsingh09/Klu-Academic-time-table"><img src="assets/project-klu.svg" width="410" alt="KLU Timetable: Chrome extension that shows subject names, live classes and attendance. JavaScript."></a>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tools-dark.svg"><img src="assets/tools-light.svg" width="416" alt="What I reach for: Python, Java, TypeScript, JS, Dart, C#, React, FastAPI, Node.js, Tailwind, Vite, ChromaDB, Gemini, Ollama, ONNX, OpenCV, PostgreSQL, Supabase, SQLite, Firebase."></picture>&nbsp;
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/now-dark.svg"><img src="assets/now-light.svg" width="416" alt="Right now: B.Tech CSE in Vijayawada, India. Building RAG apps, API security and student tools. Open to collabs, internships and OSS issues."></picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/mratulsingh09/procpulse-ai"><img src="assets/project-proc.svg" width="410" alt="ProcPulse AI: Watches a Linux system live and flags unusual processes. Python, FastAPI, scikit-learn."></a>
-  <a href="https://github.com/mratulsingh09/Pro-mailer"><img src="assets/project-mail.svg" width="410" alt="Pro Mailer: Write one message, send it to many people at once. HTML."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future"><img src="assets/project-forge.svg" width="410" alt="DataForge: Demo website for storing your data for the future. HTML."></a>
-  <img src="assets/project-travel.svg" width="410" alt="Travel Project: Travel project built with Django. Private for now. Django, Jupyter.">
-</p>
-
-<p align="center">
-  <a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><img src="assets/merges.svg" width="100%" alt="27 pull requests merged into 7 projects: youtube-automation-agent 19, open-source-discovery-platform 2, Musical-Match-Saga 2, signet 1, agent-skills 1, HatchAI 1, raspberry-pi-chromium-kiosk 1."></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/mratulsingh09"><img src="assets/link-github.svg" width="270" alt="GitHub"></a>
-  <a href="mailto:arajsingh619@gmail.com"><img src="assets/link-email.svg" width="270" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/atul-raj-singh/"><img src="assets/link-linkedin.svg" width="270" alt="LinkedIn"></a>
-</p>
-
-<p align="center">
-  <img src="assets/footer.svg" width="100%" alt="Two eyes look around and blink. Still watching for the next bug.">
-</p>
+<p align="center"><sub>Graphics generated by <a href="scripts/build_assets.py">scripts/build_assets.py</a> from real GitHub data · supports dark and light mode.</sub></p>
