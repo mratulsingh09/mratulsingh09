@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 184" width="860" height="184">
+  <defs>
+    <clipPath id="imp-clip-dark">
+      <rect width="860" height="184" rx="12"/>
+    </clipPath>
+    <linearGradient id="imp-bg-dark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.14"/>
+    </linearGradient>
+    <radialGradient id="imp-glow-dark" cx="85%" cy="35%" r="44%">
+      <stop offset="0%" stop-color="#3fb950" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#161b22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="imp-dots-dark" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#3fb950" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#imp-clip-dark)">
+    <rect width="860" height="184" fill="#161b22"/>
+    <rect width="860" height="184" fill="url(#imp-bg-dark)"/>
+    <rect width="860" height="184" fill="url(#imp-dots-dark)"/>
+    <rect width="860" height="184" fill="url(#imp-glow-dark)"/>
+    <rect x="0" y="0" width="5" height="184" fill="#3fb950"/>
+    <text x="28" y="30" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#8b949e" letter-spacing="0.8">BEFORE &amp; AFTER  ·  PROBLEMS I TURNED INTO WORKING TOOLS</text>
+  <text x="28" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e6edf3">NyayaSearch</text><rect x="172" y="51" width="214" height="22" rx="6" fill="#21262d"/><text x="279" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">raw court PDFs</text><text x="414" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#58a6ff">→</text><rect x="442" y="51" width="390" height="22" rx="6" fill="#0d1117" stroke="#3fb950" stroke-width="1"/><text x="637" y="66" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3fb950">cited RAG answers</text>
+  <text x="28" y="98" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e6edf3">KLU Timetable</text><rect x="172" y="83" width="214" height="22" rx="6" fill="#21262d"/><text x="279" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">manual portal clicks</text><text x="414" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#58a6ff">→</text><rect x="442" y="83" width="390" height="22" rx="6" fill="#0d1117" stroke="#3fb950" stroke-width="1"/><text x="637" y="98" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3fb950">live Chrome extension</text>
+  <text x="28" y="130" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e6edf3">Face Reaction</text><rect x="172" y="115" width="214" height="22" rx="6" fill="#21262d"/><text x="279" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">static image demos</text><text x="414" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#58a6ff">→</text><rect x="442" y="115" width="390" height="22" rx="6" fill="#0d1117" stroke="#3fb950" stroke-width="1"/><text x="637" y="130" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3fb950">real-time ONNX webcam</text>
+  <text x="28" y="162" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#e6edf3">SentinelAPI</text><rect x="172" y="147" width="214" height="22" rx="6" fill="#21262d"/><text x="279" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#8b949e">blind API traffic</text><text x="414" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="13" fill="#58a6ff">→</text><rect x="442" y="147" width="390" height="22" rx="6" fill="#0d1117" stroke="#3fb950" stroke-width="1"/><text x="637" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="600" fill="#3fb950">live threat rate-limiter</text>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="182.5" rx="12" fill="none" stroke="#3fb950" stroke-opacity="0.35" stroke-width="1.2"/>
+</svg>

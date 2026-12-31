@@ -1,10 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 154" width="416" height="154">
-  <rect width="416" height="154" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
-  <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1f2328">ProcPulse AI</text>
-  <text x="394" y="35" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1a7f37">Systems · ML</text>
-  <text x="22" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">Watches a Linux system live and flags unusual</text>
-  <text x="22" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" fill="#57606a">processes before they eat your machine.</text>
-  <rect x="22.0" y="114" width="57.4" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="50.7" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">Python</text>
-  <rect x="85.4" y="114" width="64.3" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="117.6" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">FastAPI</text>
-  <rect x="155.7" y="114" width="98.8" height="22" rx="11" fill="#eaeef2" stroke="#d0d7de" stroke-width="0.9"/><text x="205.1" y="129" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" fill="#1f2328">scikit-learn</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 168" width="416" height="168">
+  <defs>
+    <clipPath id="clip-procpulse-light">
+      <rect width="416" height="168" rx="12"/>
+    </clipPath>
+    <linearGradient id="bg-procpulse-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.09"/>
+    </linearGradient>
+    <radialGradient id="glow-procpulse-light" cx="84%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots-procpulse-light" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#f59e0b" opacity="0.14"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#clip-procpulse-light)">
+    <rect width="416" height="168" fill="#f6f8fa"/>
+    <rect width="416" height="168" fill="url(#bg-procpulse-light)"/>
+    <rect width="416" height="168" fill="url(#dots-procpulse-light)"/>
+    <rect width="416" height="168" fill="url(#glow-procpulse-light)"/>
+    <rect x="0" y="0" width="5" height="168" fill="#f59e0b"/>
+    <text x="22" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#1f2328">ProcPulse AI</text>
+    <text x="22" y="53" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#f59e0b">SYSTEMS · ML</text>
+    <text x="22" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">Watches a Linux system live and flags unusual</text>
+    <text x="22" y="103" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#57606a">processes before they eat your machine.</text>
+  <g transform="translate(292, 18)"><rect width="104" height="58" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/><rect x="10" y="22" width="9" height="26" rx="2" fill="#34d399"/><rect x="24" y="30" width="9" height="18" rx="2" fill="#34d399"/><rect x="38" y="16" width="9" height="32" rx="2" fill="#38bdf8"/><rect x="52" y="6" width="9" height="42" rx="2" fill="#f59e0b"/><rect x="66" y="26" width="9" height="22" rx="2" fill="#34d399"/><rect x="80" y="34" width="9" height="14" rx="2" fill="#34d399"/><text x="52" y="13" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" fill="#f59e0b">CPU ANOMALY</text></g>
+  <rect x="22.0" y="128" width="55.8" height="21" rx="10.5" fill="#eaeef2" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="0.9"/><text x="49.9" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#1f2328">Python</text>
+  <rect x="83.8" y="128" width="62.6" height="21" rx="10.5" fill="#eaeef2" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="0.9"/><text x="115.1" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#1f2328">FastAPI</text>
+  <rect x="152.4" y="128" width="96.6" height="21" rx="10.5" fill="#eaeef2" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="0.9"/><text x="200.7" y="142" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#1f2328">scikit-learn</text>
+  </g>
+  <rect x="0.75" y="0.75" width="414.5" height="166.5" rx="12" fill="none" stroke="#f59e0b" stroke-opacity="0.28" stroke-width="1.2"/>
 </svg>

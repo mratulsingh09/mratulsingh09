@@ -1,8 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 176" width="416" height="176">
-  <rect width="416" height="176" rx="12" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
-  <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1f2328">Right now · CSE life</text>
-  <text x="22" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969da">DEGREE</text><text x="108" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328">B.Tech CSE · Vijayawada, India</text>
-  <text x="22" y="94" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969da">BUILDING</text><text x="108" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328">RAG apps, API security &amp; student tools</text>
-  <text x="22" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969da">RECENT</text><text x="108" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328">Wasm-trace, Hisaably, glowblock</text>
-  <text x="22" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#0969da">OPEN TO</text><text x="108" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#1f2328">Collabs, internships &amp; cool OSS issues</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 190" width="416" height="190">
+  <defs>
+    <clipPath id="info-clip-light-4f46e5">
+      <rect width="416" height="190" rx="12"/>
+    </clipPath>
+    <linearGradient id="info-bg-light-4f46e5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f6f8fa"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.09"/>
+    </linearGradient>
+    <radialGradient id="info-glow-light-4f46e5" cx="88%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#f6f8fa" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="info-dots-light-4f46e5" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#4f46e5" opacity="0.14"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#info-clip-light-4f46e5)">
+    <rect width="416" height="190" fill="#f6f8fa"/>
+    <rect width="416" height="190" fill="url(#info-bg-light-4f46e5)"/>
+    <rect width="416" height="190" fill="url(#info-dots-light-4f46e5)"/>
+    <rect width="416" height="190" fill="url(#info-glow-light-4f46e5)"/>
+    <rect x="0" y="0" width="5" height="190" fill="#4f46e5"/>
+    <circle cx="28" cy="30" r="4" fill="#4f46e5">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#1f2328">Right now · CSE life</text>
+  <rect x="22" y="54" width="78" height="22" rx="6" fill="#059669" fill-opacity="0.14" stroke="#059669" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#059669">DEGREE</text>  <text x="112" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">B.Tech CSE · India</text>
+  <rect x="22" y="85" width="78" height="22" rx="6" fill="#0284c7" fill-opacity="0.14" stroke="#0284c7" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#0284c7">BUILDING</text>  <text x="112" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">RAG apps, API security &amp; student tools</text>
+  <rect x="22" y="116" width="78" height="22" rx="6" fill="#4f46e5" fill-opacity="0.14" stroke="#4f46e5" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#4f46e5">RECENT</text>  <text x="112" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Wasm-trace, Hisaably, glowblock</text>
+  <rect x="22" y="147" width="78" height="22" rx="6" fill="#ea580c" fill-opacity="0.14" stroke="#ea580c" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#ea580c">OPEN TO</text>  <text x="112" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#1f2328">Collabs, internships &amp; cool OSS issues</text>
+  </g>
+  <rect x="0.75" y="0.75" width="414.5" height="188.5" rx="12" fill="none" stroke="#4f46e5" stroke-opacity="0.28" stroke-width="1.2"/>
 </svg>

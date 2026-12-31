@@ -1,22 +1,75 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 170" width="860" height="170">
-  <rect width="860" height="170" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
-  <text x="32" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#e6edf3">28 pull requests merged into 8 projects</text>
-  <text x="32" y="54" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">Auto-updated weekly via GitHub Actions · sorted by merged count</text>
-  <rect x="32" y="68" width="796" height="22" rx="4" fill="#21262d"/>
-  <rect x="32.0" y="68" width="538.6" height="22" rx="3" fill="#58a6ff"/>
-  <rect x="572.1" y="68" width="55.4" height="22" rx="3" fill="#3fb950"/>
-  <rect x="629.0" y="68" width="55.4" height="22" rx="3" fill="#bc8cff"/>
-  <rect x="685.9" y="68" width="26.9" height="22" rx="3" fill="#d29922"/>
-  <rect x="714.3" y="68" width="26.9" height="22" rx="3" fill="#ff7b72"/>
-  <rect x="742.7" y="68" width="26.9" height="22" rx="3" fill="#79c0ff"/>
-  <rect x="771.1" y="68" width="26.9" height="22" rx="3" fill="#8b949e"/>
-  <rect x="799.6" y="68" width="26.9" height="22" rx="3" fill="#56d364"/>
-  <rect x="32" y="108" width="10" height="10" rx="2" fill="#58a6ff"/><text x="48" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">youtube-automation-ag…</text><text x="216" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">19</text>
-  <rect x="234" y="108" width="10" height="10" rx="2" fill="#3fb950"/><text x="250" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">open-source-discovery…</text><text x="418" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">2</text>
-  <rect x="436" y="108" width="10" height="10" rx="2" fill="#bc8cff"/><text x="452" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">Musical-Match-Saga</text><text x="620" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">2</text>
-  <rect x="638" y="108" width="10" height="10" rx="2" fill="#d29922"/><text x="654" y="117" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">signet</text><text x="822" y="117" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
-  <rect x="32" y="134" width="10" height="10" rx="2" fill="#ff7b72"/><text x="48" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">Halonyx</text><text x="216" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
-  <rect x="234" y="134" width="10" height="10" rx="2" fill="#79c0ff"/><text x="250" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">HatchAI</text><text x="418" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
-  <rect x="436" y="134" width="10" height="10" rx="2" fill="#8b949e"/><text x="452" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">agent-skills</text><text x="620" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
-  <rect x="638" y="134" width="10" height="10" rx="2" fill="#56d364"/><text x="654" y="143" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#e6edf3">raspberry-pi-chromium…</text><text x="822" y="143" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#8b949e">1</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368">
+  <defs>
+    <clipPath id="tally-clip-dark">
+      <rect width="860" height="368" rx="12"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#tally-clip-dark)">
+    <rect width="860" height="368" fill="#071017"/>
+  <circle cx="753" cy="12" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="766" cy="12" r="1.3" fill="#38bdf8" opacity="0.11"/>
+  <circle cx="779" cy="12" r="1.7" fill="#38bdf8" opacity="0.16"/>
+  <circle cx="792" cy="12" r="2.0" fill="#38bdf8" opacity="0.22"/>
+  <circle cx="805" cy="12" r="2.4" fill="#38bdf8" opacity="0.27"/>
+  <circle cx="818" cy="12" r="2.8" fill="#38bdf8" opacity="0.32"/>
+  <circle cx="831" cy="12" r="3.1" fill="#38bdf8" opacity="0.38"/>
+  <circle cx="844" cy="12" r="3.5" fill="#38bdf8" opacity="0.43"/>
+  <circle cx="753" cy="24" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="766" cy="24" r="1.3" fill="#38bdf8" opacity="0.11"/>
+  <circle cx="779" cy="24" r="1.7" fill="#38bdf8" opacity="0.16"/>
+  <circle cx="792" cy="24" r="2.0" fill="#38bdf8" opacity="0.21"/>
+  <circle cx="805" cy="24" r="2.4" fill="#38bdf8" opacity="0.27"/>
+  <circle cx="818" cy="24" r="2.7" fill="#38bdf8" opacity="0.32"/>
+  <circle cx="831" cy="24" r="3.1" fill="#38bdf8" opacity="0.37"/>
+  <circle cx="844" cy="24" r="3.3" fill="#38bdf8" opacity="0.41"/>
+  <circle cx="753" cy="36" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="766" cy="36" r="1.2" fill="#38bdf8" opacity="0.10"/>
+  <circle cx="779" cy="36" r="1.6" fill="#38bdf8" opacity="0.15"/>
+  <circle cx="792" cy="36" r="1.9" fill="#38bdf8" opacity="0.20"/>
+  <circle cx="805" cy="36" r="2.3" fill="#38bdf8" opacity="0.25"/>
+  <circle cx="818" cy="36" r="2.6" fill="#38bdf8" opacity="0.29"/>
+  <circle cx="831" cy="36" r="2.8" fill="#38bdf8" opacity="0.33"/>
+  <circle cx="844" cy="36" r="3.0" fill="#38bdf8" opacity="0.36"/>
+  <circle cx="753" cy="48" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="766" cy="48" r="1.1" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="779" cy="48" r="1.5" fill="#38bdf8" opacity="0.13"/>
+  <circle cx="792" cy="48" r="1.8" fill="#38bdf8" opacity="0.18"/>
+  <circle cx="805" cy="48" r="2.1" fill="#38bdf8" opacity="0.22"/>
+  <circle cx="818" cy="48" r="2.3" fill="#38bdf8" opacity="0.26"/>
+  <circle cx="831" cy="48" r="2.5" fill="#38bdf8" opacity="0.29"/>
+  <circle cx="844" cy="48" r="2.6" fill="#38bdf8" opacity="0.31"/>
+  <circle cx="753" cy="60" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="766" cy="60" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="779" cy="60" r="1.3" fill="#38bdf8" opacity="0.10"/>
+  <circle cx="792" cy="60" r="1.6" fill="#38bdf8" opacity="0.15"/>
+  <circle cx="805" cy="60" r="1.9" fill="#38bdf8" opacity="0.19"/>
+  <circle cx="818" cy="60" r="2.1" fill="#38bdf8" opacity="0.22"/>
+  <circle cx="831" cy="60" r="2.2" fill="#38bdf8" opacity="0.25"/>
+  <circle cx="844" cy="60" r="2.3" fill="#38bdf8" opacity="0.26"/>
+  <circle cx="766" cy="72" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="779" cy="72" r="1.1" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="792" cy="72" r="1.4" fill="#38bdf8" opacity="0.11"/>
+  <circle cx="805" cy="72" r="1.6" fill="#38bdf8" opacity="0.15"/>
+  <circle cx="818" cy="72" r="1.8" fill="#38bdf8" opacity="0.18"/>
+  <circle cx="831" cy="72" r="1.9" fill="#38bdf8" opacity="0.20"/>
+  <circle cx="844" cy="72" r="2.0" fill="#38bdf8" opacity="0.21"/>
+  <circle cx="766" cy="84" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="779" cy="84" r="1.0" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="792" cy="84" r="1.1" fill="#38bdf8" opacity="0.08"/>
+  <circle cx="805" cy="84" r="1.3" fill="#38bdf8" opacity="0.11"/>
+  <circle cx="818" cy="84" r="1.5" fill="#38bdf8" opacity="0.13"/>
+  <circle cx="831" cy="84" r="1.6" fill="#38bdf8" opacity="0.15"/>
+  <circle cx="844" cy="84" r="1.7" fill="#38bdf8" opacity="0.16"/>
+    <text x="32" y="54" font-family="'Arial Narrow', 'Impact', 'Segoe UI', Helvetica, sans-serif" font-size="38" font-weight="900" fill="#f3efe2" letter-spacing="-0.5">28 MERGED. 8 PROJECTS.</text>
+    <text x="32" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#94a3b8">Pull requests merged into other people&#39;s repositories, 8 projects so far.</text>
+  <text x="32" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">youtube-automation-agent</text>  <rect x="268" y="104" width="520.0" height="18" rx="3" fill="#34d399"/>  <text x="798.0" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">19</text>
+  <text x="32" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">open-source-discovery-platf…</text>  <rect x="268" y="134" width="54.7" height="18" rx="3" fill="#f3efe2"/>  <text x="332.7" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">2</text>
+  <text x="32" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">Musical-Match-Saga</text>  <rect x="268" y="164" width="54.7" height="18" rx="3" fill="#f3efe2"/>  <text x="332.7" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">2</text>
+  <text x="32" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">signet</text>  <rect x="268" y="194" width="27.4" height="18" rx="3" fill="#f3efe2"/>  <text x="305.4" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">1</text>
+  <text x="32" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">Halonyx</text>  <rect x="268" y="224" width="27.4" height="18" rx="3" fill="#f3efe2"/>  <text x="305.4" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">1</text>
+  <text x="32" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">HatchAI</text>  <rect x="268" y="254" width="27.4" height="18" rx="3" fill="#f3efe2"/>  <text x="305.4" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">1</text>
+  <text x="32" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">agent-skills</text>  <rect x="268" y="284" width="27.4" height="18" rx="3" fill="#f3efe2"/>  <text x="305.4" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">1</text>
+  <text x="32" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#f3efe2">raspberry-pi-chromium-kiosk</text>  <rect x="268" y="314" width="27.4" height="18" rx="3" fill="#f3efe2"/>  <text x="305.4" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#f3efe2">1</text>
+  </g>
+  <rect x="0.75" y="0.75" width="858.5" height="366.5" rx="12" fill="none" stroke="#1b2833" stroke-width="1.2"/>
 </svg>

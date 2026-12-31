@@ -1,8 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 176" width="416" height="176">
-  <rect width="416" height="176" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
-  <text x="22" y="36" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#e6edf3">What I reach for</text>
-  <text x="22" y="66" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#58a6ff">LANGS</text><text x="108" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">Python, Java, TypeScript, JS, Dart, C#</text>
-  <text x="22" y="94" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#58a6ff">WEB</text><text x="108" y="94" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">React, FastAPI, Node.js, Tailwind, Vite</text>
-  <text x="22" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#58a6ff">AI / CV</text><text x="108" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">ChromaDB, Gemini, Ollama, ONNX, OpenCV</text>
-  <text x="22" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" font-weight="700" fill="#58a6ff">DATA</text><text x="108" y="150" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#e6edf3">PostgreSQL, Supabase, SQLite, Firebase</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 416 190" width="416" height="190">
+  <defs>
+    <clipPath id="info-clip-dark-34d399">
+      <rect width="416" height="190" rx="12"/>
+    </clipPath>
+    <linearGradient id="info-bg-dark-34d399" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.14"/>
+    </linearGradient>
+    <radialGradient id="info-glow-dark-34d399" cx="88%" cy="22%" r="50%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#161b22" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="info-dots-dark-34d399" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#34d399" opacity="0.18"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#info-clip-dark-34d399)">
+    <rect width="416" height="190" fill="#161b22"/>
+    <rect width="416" height="190" fill="url(#info-bg-dark-34d399)"/>
+    <rect width="416" height="190" fill="url(#info-dots-dark-34d399)"/>
+    <rect width="416" height="190" fill="url(#info-glow-dark-34d399)"/>
+    <rect x="0" y="0" width="5" height="190" fill="#34d399"/>
+    <circle cx="28" cy="30" r="4" fill="#34d399">
+      <animate attributeName="opacity" values="0.45;1;0.45" dur="2.2s" repeatCount="indefinite"/>
+    </circle>
+    <text x="40" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#e6edf3">What I reach for</text>
+  <rect x="22" y="54" width="78" height="22" rx="6" fill="#34d399" fill-opacity="0.14" stroke="#34d399" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="69" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#34d399">LANGS</text>  <text x="112" y="69" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">Python, Java, TypeScript, JS, Dart, C#</text>
+  <rect x="22" y="85" width="78" height="22" rx="6" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="100" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#38bdf8">WEB</text>  <text x="112" y="100" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">React, FastAPI, Node.js, Tailwind, Vite</text>
+  <rect x="22" y="116" width="78" height="22" rx="6" fill="#818cf8" fill-opacity="0.14" stroke="#818cf8" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="131" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#818cf8">AI / CV</text>  <text x="112" y="131" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">ChromaDB, Gemini, Ollama, ONNX, OpenCV</text>
+  <rect x="22" y="147" width="78" height="22" rx="6" fill="#fb923c" fill-opacity="0.14" stroke="#fb923c" stroke-opacity="0.35" stroke-width="0.9"/>  <text x="61" y="162" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#fb923c">DATA</text>  <text x="112" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#e6edf3">PostgreSQL, Supabase, SQLite, Firebase</text>
+  </g>
+  <rect x="0.75" y="0.75" width="414.5" height="188.5" rx="12" fill="none" stroke="#34d399" stroke-opacity="0.35" stroke-width="1.2"/>
 </svg>

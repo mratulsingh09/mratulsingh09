@@ -1,34 +1,86 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 192" width="860" height="192">
-  <rect width="860" height="192" rx="14" fill="#161b22" stroke="#30363d" stroke-width="1.2"/>
-  <g opacity="0.55">
-    <path d="M0 48 H860 M0 96 H860 M0 144 H860" stroke="#21262d" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 336" width="860" height="336">
+  <defs>
+    <clipPath id="banner-clip-dark">
+      <rect width="860" height="336" rx="14"/>
+    </clipPath>
+    <linearGradient id="name-grad-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="52%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="left-fade-dark" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#070a10" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#070a10" stop-opacity="0.97"/>
+      <stop offset="68%" stop-color="#070a10" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1-dark" cx="80%" cy="44%" r="40%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.20"/>
+      <stop offset="55%" stop-color="#818cf8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070a10" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2-dark" cx="15%" cy="18%" r="36%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#070a10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <g clip-path="url(#banner-clip-dark)">
+    <rect width="860" height="336" fill="#070a10"/>
+    <rect width="860" height="336" fill="url(#glow1-dark)"/>
+    <rect width="860" height="336" fill="url(#glow2-dark)"/>
+  <circle cx="690" cy="148" r="54" fill="none" stroke="#38bdf8" stroke-opacity="0.3" stroke-width="1.1"/>
+  <circle cx="690" cy="148" r="96" fill="none" stroke="#38bdf8" stroke-opacity="0.22" stroke-width="1.1" stroke-dasharray="4,4"/>
+  <circle cx="690" cy="148" r="142" fill="none" stroke="#38bdf8" stroke-opacity="0.16" stroke-width="1.1"/>
+  <circle cx="690" cy="148" r="192" fill="none" stroke="#38bdf8" stroke-opacity="0.1" stroke-width="1.1" stroke-dasharray="6,6"/>
+  <g transform="rotate(-22 690 148)"><ellipse cx="690" cy="148" rx="118" ry="42" fill="none" stroke="#34d399" stroke-opacity="0.55" stroke-width="1.8"/><g><animateTransform attributeName="transform" type="rotate" from="0 690 148" to="360 690 148" dur="9s" repeatCount="indefinite"/><circle cx="808" cy="148" r="4.2" fill="#34d399"/></g></g>
+  <g transform="rotate(34 690 148)"><ellipse cx="690" cy="148" rx="134" ry="48" fill="none" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.5"/><g><animateTransform attributeName="transform" type="rotate" from="0 690 148" to="360 690 148" dur="12s" repeatCount="indefinite"/><circle cx="824" cy="148" r="4.2" fill="#38bdf8"/></g></g>
+  <g transform="rotate(82 690 148)"><ellipse cx="690" cy="148" rx="102" ry="34" fill="none" stroke="#818cf8" stroke-opacity="0.55" stroke-width="1.6"/><g><animateTransform attributeName="transform" type="rotate" from="0 690 148" to="360 690 148" dur="7s" repeatCount="indefinite"/><circle cx="792" cy="148" r="4.2" fill="#818cf8"/></g></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="0 690 148" to="360 690 148" dur="7s" repeatCount="indefinite"/><circle cx="744" cy="148" r="4.0" fill="#34d399"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="75 690 148" to="435 690 148" dur="11s" repeatCount="indefinite"/><circle cx="786" cy="148" r="4.5" fill="#38bdf8"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="150 690 148" to="510 690 148" dur="15s" repeatCount="indefinite"/><circle cx="832" cy="148" r="3.8" fill="#818cf8"/></g>
+  <g><animateTransform attributeName="transform" type="rotate" from="225 690 148" to="585 690 148" dur="20s" repeatCount="indefinite"/><circle cx="882" cy="148" r="3.2" fill="#34d399"/></g>
+  <line x1="440" y1="0" x2="380" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="494" y1="0" x2="434" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="548" y1="0" x2="488" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="602" y1="0" x2="542" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="656" y1="0" x2="596" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="710" y1="0" x2="650" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="764" y1="0" x2="704" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="818" y1="0" x2="758" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="872" y1="0" x2="812" y2="336" stroke="#818cf8" stroke-opacity="0.09" stroke-width="1"/>
+  <line x1="430" y1="36" x2="860" y2="36" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="430" y1="90" x2="860" y2="90" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="430" y1="144" x2="860" y2="144" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="430" y1="198" x2="860" y2="198" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="430" y1="252" x2="860" y2="252" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <line x1="430" y1="306" x2="860" y2="306" stroke="#38bdf8" stroke-opacity="0.07" stroke-width="1"/>
+  <circle cx="690" cy="148" r="14" fill="#34d399" opacity="0.22"><animate attributeName="r" values="12;20;12" dur="3.0s" repeatCount="indefinite"/></circle>  <circle cx="690" cy="148" r="6" fill="#34d399"/>
+  <line x1="690" y1="148" x2="796.9" y2="197.9" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.1"/>  <circle cx="796.9" cy="197.9" r="3.2" fill="#34d399" opacity="0.9"/>
+  <line x1="690" y1="148" x2="607.3" y2="217.4" stroke="#818cf8" stroke-opacity="0.28" stroke-width="1.1"/>  <circle cx="607.3" cy="217.4" r="3.2" fill="#818cf8" opacity="0.9"/>
+  <line x1="690" y1="148" x2="575.7" y2="82.0" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.1"/>  <circle cx="575.7" cy="82.0" r="3.2" fill="#38bdf8" opacity="0.9"/>
+  <line x1="690" y1="148" x2="761.1" y2="46.4" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="1.1"/>  <circle cx="761.1" cy="46.4" r="3.2" fill="#38bdf8" opacity="0.9"/>
+  <line x1="690" y1="148" x2="837.7" y2="122.0" stroke="#34d399" stroke-opacity="0.28" stroke-width="1.1"/>  <circle cx="837.7" cy="122.0" r="3.2" fill="#34d399" opacity="0.9"/>
+    <rect width="585" height="336" fill="url(#left-fade-dark)"/>
+    <rect x="48" y="34" width="176" height="24" rx="12" fill="#0d1320" stroke="#1f2a40" stroke-width="1"/>
+    <circle cx="62" cy="46" r="3.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <text x="73" y="50" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#34d399" letter-spacing="1.0">B.TECH CSE · INDIA</text>
+    <text x="46" y="142" font-family="'Arial Narrow', 'Impact', 'Segoe UI', Helvetica, sans-serif" font-size="86" font-weight="900" fill="#f8fafc" letter-spacing="-1.5">ATUL RAJ</text>
+    <text x="46" y="220" font-family="'Arial Narrow', 'Impact', 'Segoe UI', Helvetica, sans-serif" font-size="86" font-weight="900" fill="url(#name-grad-dark)" letter-spacing="-1.5">SINGH</text>
+    <text x="50" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="14.5" font-weight="700" fill="#34d399">while (alive) { read(); build(); ship(); }</text>
+    <text x="50" y="291" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="500" fill="#cbd5e1">Engineering real-time AI, APIs, and useful software.</text>
+    <g transform="translate(566, 224)">
+      <rect width="262" height="84" rx="10" fill="#0d1320" stroke="#1f2a40" stroke-width="1.1" fill-opacity="0.92"/>
+      <circle cx="14" cy="14" r="3" fill="#ff5f56"/>
+      <circle cx="25" cy="14" r="3" fill="#ffbd2e"/>
+      <circle cx="36" cy="14" r="3" fill="#27c93f"/>
+      <text x="14" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34d399">$ whoami</text>
+      <text x="76" y="38" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#f8fafc">atul · @mratulsingh09</text>
+      <text x="14" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#38bdf8">stack</text>
+      <text x="76" y="56" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#94a3b8">rag · onnx · fastapi · react</text>
+      <text x="14" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#818cf8">status</text>
+      <text x="76" y="74" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" fill="#34d399">shipping &amp; learning daily</text>
+    </g>
   </g>
-  <line x1="680" y1="48" x2="728" y2="30" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="728" y1="30" x2="776" y2="52" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="776" y1="52" x2="812" y2="98" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="812" y1="98" x2="778" y2="146" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="778" y1="146" x2="724" y2="154" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="724" y1="154" x2="674" y2="120" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="674" y1="120" x2="680" y2="48" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="680" y1="48" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="728" y1="30" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="776" y1="52" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="778" y1="146" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="724" y1="154" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <line x1="674" y1="120" x2="734" y2="92" stroke="#58a6ff" stroke-opacity="0.30" stroke-width="1.2"/>
-  <circle cx="680" cy="48" r="3.2" fill="#58a6ff"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="728" cy="30" r="3.2" fill="#3fb950"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.0s" repeatCount="indefinite"/></circle>
-  <circle cx="776" cy="52" r="3.2" fill="#bc8cff"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
-  <circle cx="812" cy="98" r="3.2" fill="#58a6ff"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.2s" repeatCount="indefinite"/></circle>
-  <circle cx="778" cy="146" r="3.2" fill="#3fb950"><animate attributeName="opacity" values="0.4;1;0.4" dur="2.4s" repeatCount="indefinite"/></circle>
-  <circle cx="724" cy="154" r="3.2" fill="#bc8cff"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.0s" repeatCount="indefinite"/></circle>
-  <circle cx="674" cy="120" r="3.2" fill="#58a6ff"><animate attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/></circle>
-  <circle cx="734" cy="92" r="5.0" fill="#3fb950"><animate attributeName="opacity" values="0.4;1;0.4" dur="4.2s" repeatCount="indefinite"/></circle>
-  <rect x="40" y="34" width="10" height="10" rx="5" fill="#3fb950">
-    <animate attributeName="opacity" values="1;0.35;1" dur="2.0s" repeatCount="indefinite"/>
-  </rect>
-  <text x="58" y="43" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#58a6ff" letter-spacing="1.2">VIJAYAWADA, INDIA  ·  B.TECH CSE STUDENT</text>
-  <text x="40" y="96" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="42" font-weight="700" fill="#e6edf3" letter-spacing="-0.8">Atul Raj Singh</text>
-  <text x="40" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">I build real-time AI, RAG tools, and the full-stack apps students actually use.</text>
-  <text x="40" y="160" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#8b949e">@mratulsingh09  ·  28 merged PRs  ·  15 original repos  ·  63 public repos</text>
+  <rect x="0.75" y="0.75" width="858.5" height="334.5" rx="14" fill="none" stroke="#1e293b" stroke-width="1.2"/>
 </svg>
