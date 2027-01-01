@@ -223,6 +223,13 @@ def make_pill(label: str, mode: str, t: dict, width: int = 136, icon: str = "glo
             f'<line x1="17" y1="20.5" x2="23" y2="20.5" stroke="{accent}" stroke-width="1.3" stroke-linecap="round"/>'
             f'<line x1="17" y1="23.5" x2="20.5" y2="23.5" stroke="{accent}" stroke-width="1.3" stroke-linecap="round"/>'
         )
+    elif icon == "hf":
+        glyph = (
+            f'<circle cx="20" cy="20" r="7" fill="none" stroke="{accent}" stroke-width="1.5"/>'
+            f'<circle cx="17.5" cy="18.2" r="1" fill="{accent}"/>'
+            f'<circle cx="22.5" cy="18.2" r="1" fill="{accent}"/>'
+            f'<path d="M16.8 21.5 Q20 24.5 23.2 21.5" fill="none" stroke="{accent}" stroke-width="1.4" stroke-linecap="round"/>'
+        )
     else:  # email
         glyph = (
             f'<rect x="13" y="15" width="14" height="10" rx="2" fill="none" stroke="{accent}" stroke-width="1.5"/>'
@@ -783,6 +790,7 @@ for mode, t in THEMES.items():
     write_svg(f"link-oss-{mode}.svg", make_pill("Merged PRs", mode, t, 136, "pr", "#818cf8" if mode == "dark" else "#4f46e5"))
     write_svg(f"link-portfolio-{mode}.svg", make_pill("Portfolio", mode, t, 122, "globe", "#34d399" if mode == "dark" else "#059669"))
     write_svg(f"link-resume-{mode}.svg", make_pill("Resume", mode, t, 114, "resume", "#f472b6" if mode == "dark" else "#db2777"))
+    write_svg(f"link-hf-{mode}.svg", make_pill("Hugging Face", mode, t, 144, "hf", "#fbbf24" if mode == "dark" else "#d97706"))
     write_svg(f"tally-{mode}.svg", make_tally(mode, t))
     write_svg(f"pipeline-{mode}.svg", make_pipeline(mode, t))
     write_svg(
