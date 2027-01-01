@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://atul-raj-singh-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>
+  <a href="https://github.com/mratulsingh09/mratulsingh09/blob/main/Atul_Raj_Singh_Resume.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" height="36" alt="Resume"></picture></a>
   <a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-oss-dark.svg"><img src="assets/link-oss-light.svg" height="36" alt="Merged PRs"></picture></a>
   <a href="https://www.linkedin.com/in/atul-raj-singh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
   <a href="mailto:arajsingh619@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="36" alt="Email"></picture></a>
