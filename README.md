@@ -1,4 +1,4 @@
-<a href="https://atul-raj-singh-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Atul Raj Singh. B.Tech CSE student in India. I build real-time AI, RAG tools, and the full-stack apps students actually use. 28 merged PRs, 15 original repos, 63 public repos."></picture></a>
+<a href="https://atul-raj-singh-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Atul Raj Singh. B.Tech CSE student in India. I build real-time AI, RAG tools, and the full-stack apps students actually use. 32 merged PRs, 23 original repos, 78 public repos."></picture></a>
 
 <p align="center">
   <a href="https://atul-raj-singh-portfolio.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="36" alt="Portfolio"></picture></a>
@@ -13,9 +13,9 @@ I'm a **B.Tech CSE student** from India who likes building things that run live�
 
 ## Open source
 
-<a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tally-dark.svg"><img src="assets/tally-light.svg" width="100%" alt="28 pull requests merged into 8 projects: youtube-automation-agent 19, open-source-discovery-platform 2, Musical-Match-Saga 2, signet 1, Halonyx 1, HatchAI 1, agent-skills 1, raspberry-pi-chromium-kiosk 1."></picture></a>
+<a href="https://github.com/search?q=author%3Amratulsingh09+is%3Apr+is%3Amerged&type=pullrequests"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tally-dark.svg"><img src="assets/tally-light.svg" width="100%" alt="32 pull requests merged into 10 projects: youtube-automation-agent 19, open-source-discovery-platform 2, Musical-Match-Saga 2, teams-for-linux 2, CampusDesk 2, signet 1, Halonyx 1, HatchAI 1, agent-skills 1, raspberry-pi-chromium-kiosk 1."></picture></a>
 
-**28 merged PRs across 8 repositories**, mostly automation agents, discovery platforms, and developer tooling — see the full breakdown in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
+**32 merged PRs across 10 repositories**, mostly automation agents, discovery platforms, and developer tooling — see the full breakdown in [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
 
 ## How I build
 

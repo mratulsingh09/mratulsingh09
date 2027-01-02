@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 368" width="860" height="368">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 428" width="860" height="428">
   <defs>
     <clipPath id="tally-clip-light">
-      <rect width="860" height="368" rx="12"/>
+      <rect width="860" height="428" rx="12"/>
     </clipPath>
   </defs>
   <g clip-path="url(#tally-clip-light)">
-    <rect width="860" height="368" fill="#f7f4ec"/>
+    <rect width="860" height="428" fill="#f7f4ec"/>
   <circle cx="753" cy="12" r="1.0" fill="#0284c7" opacity="0.08"/>
   <circle cx="766" cy="12" r="1.3" fill="#0284c7" opacity="0.11"/>
   <circle cx="779" cy="12" r="1.7" fill="#0284c7" opacity="0.16"/>
@@ -60,16 +60,18 @@
   <circle cx="818" cy="84" r="1.5" fill="#0284c7" opacity="0.13"/>
   <circle cx="831" cy="84" r="1.6" fill="#0284c7" opacity="0.15"/>
   <circle cx="844" cy="84" r="1.7" fill="#0284c7" opacity="0.16"/>
-    <text x="32" y="54" font-family="'Arial Narrow', 'Impact', 'Segoe UI', Helvetica, sans-serif" font-size="38" font-weight="900" fill="#0f172a" letter-spacing="-0.5">28 MERGED. 8 PROJECTS.</text>
-    <text x="32" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Pull requests merged into other people&#39;s repositories, 8 projects so far.</text>
+    <text x="32" y="54" font-family="'Arial Narrow', 'Impact', 'Segoe UI', Helvetica, sans-serif" font-size="38" font-weight="900" fill="#0f172a" letter-spacing="-0.5">32 MERGED. 10 PROJECTS.</text>
+    <text x="32" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Pull requests merged into other people&#39;s repositories, 10 projects so far.</text>
   <text x="32" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">youtube-automation-agent</text>  <rect x="268" y="104" width="520.0" height="18" rx="3" fill="#059669"/>  <text x="798.0" y="118" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">19</text>
   <text x="32" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">open-source-discovery-platf…</text>  <rect x="268" y="134" width="54.7" height="18" rx="3" fill="#1e293b"/>  <text x="332.7" y="148" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">2</text>
   <text x="32" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">Musical-Match-Saga</text>  <rect x="268" y="164" width="54.7" height="18" rx="3" fill="#1e293b"/>  <text x="332.7" y="178" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">2</text>
-  <text x="32" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">signet</text>  <rect x="268" y="194" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
-  <text x="32" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">Halonyx</text>  <rect x="268" y="224" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
-  <text x="32" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">HatchAI</text>  <rect x="268" y="254" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
-  <text x="32" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">agent-skills</text>  <rect x="268" y="284" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
-  <text x="32" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">raspberry-pi-chromium-kiosk</text>  <rect x="268" y="314" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
+  <text x="32" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">teams-for-linux</text>  <rect x="268" y="194" width="54.7" height="18" rx="3" fill="#1e293b"/>  <text x="332.7" y="208" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">2</text>
+  <text x="32" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">CampusDesk</text>  <rect x="268" y="224" width="54.7" height="18" rx="3" fill="#1e293b"/>  <text x="332.7" y="238" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">2</text>
+  <text x="32" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">signet</text>  <rect x="268" y="254" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="268" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
+  <text x="32" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">Halonyx</text>  <rect x="268" y="284" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="298" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
+  <text x="32" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">HatchAI</text>  <rect x="268" y="314" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="328" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
+  <text x="32" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">agent-skills</text>  <rect x="268" y="344" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="358" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
+  <text x="32" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11.5" fill="#0f172a">raspberry-pi-chromium-kiosk</text>  <rect x="268" y="374" width="27.4" height="18" rx="3" fill="#1e293b"/>  <text x="305.4" y="388" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12" font-weight="700" fill="#0f172a">1</text>
   </g>
-  <rect x="0.75" y="0.75" width="858.5" height="366.5" rx="12" fill="none" stroke="#d9d4c7" stroke-width="1.2"/>
+  <rect x="0.75" y="0.75" width="858.5" height="426.5" rx="12" fill="none" stroke="#d9d4c7" stroke-width="1.2"/>
 </svg>
